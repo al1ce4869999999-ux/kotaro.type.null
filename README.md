@@ -1,0 +1,1 @@
+# kotaro.type.null
